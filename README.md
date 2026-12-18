@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.icons8.com/fluency/96/music.png" alt="Suno Player Logo" width="96"/>
+  <strong>Suno Player</strong>
 </p>
 
 <h1 align="center">🎵 Suno Player</h1>
